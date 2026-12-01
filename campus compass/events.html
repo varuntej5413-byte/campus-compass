@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Campus Compass — Events</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <div class="sample-notice" role="region" aria-label="Sample data notice">
+    <div class="container sample-notice__inner">
+      <span class="sample-notice__tag">Sample Data</span>
+      <p class="sample-notice__text">
+        All 12 campus events below are fictional sample listings dated after November 30, 2026.
+      </p>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a href="index.html" class="brand">
+        <span class="brand__mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="10"></circle>
+            <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon>
+          </svg>
+        </span>
+        <span>Campus Compass</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <ul class="site-nav__list">
+          <li><a href="index.html" class="site-nav__link">Home</a></li>
+          <li><a href="events.html" class="site-nav__link" aria-current="page">Events</a></li>
+          <li><a href="saved.html" class="site-nav__link">Saved</a></li>
+          <li><a href="teammates.html" class="site-nav__link">Teammates</a></li>
+          <li><a href="projects.html" class="site-nav__link">Projects</a></li>
+          <li><a href="index.html#about-section" class="site-nav__link">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="site-main">
+    <div class="container">
+      <section class="page-intro" aria-labelledby="events-heading">
+        <p class="page-intro__eyebrow">Campus Calendar · December 2026</p>
+        <h1 id="events-heading" class="page-intro__title">Upcoming Events</h1>
+        <p class="page-intro__lead">
+          Explore 12 sample workshops, labs, and demos across AI, Web Development, Robotics, and IoT.
+        </p>
+      </section>
+
+      <!-- Search & Category Filters (UI ready in Stage 1; JavaScript behavior added in Stage 2) -->
+      <section class="toolbar" aria-label="Event search and filters">
+        <div class="toolbar__group">
+          <label for="event-search" class="toolbar__label">Search events</label>
+          <input
+            id="event-search"
+            type="search"
+            class="toolbar__input"
+            placeholder="Search by title, venue, or keyword..."
+          >
+        </div>
+
+        <div class="toolbar__group">
+          <span class="toolbar__label" id="interest-filter-label">Filter by interest</span>
+          <div class="filter-pills" role="group" aria-labelledby="interest-filter-label">
+            <button type="button" class="filter-pill" aria-pressed="true">All</button>
+            <button type="button" class="filter-pill" aria-pressed="false">AI</button>
+            <button type="button" class="filter-pill" aria-pressed="false">Web Development</button>
+            <button type="button" class="filter-pill" aria-pressed="false">Robotics</button>
+            <button type="button" class="filter-pill" aria-pressed="false">IoT</button>
+          </div>
+        </div>
+
+        <p class="toolbar__note">
+          Stage 1 preview: search, interest filtering, and bookmark saving will be activated with JavaScript in Stage 2.
+        </p>
+      </section>
+
+      <!-- 12 Sample Events -->
+      <section aria-label="Event listings">
+        <div class="card-grid">
+          <!-- Event 1 -->
+          <article class="card">
+            <div class="card__top">
+              <span class="category-badge category-badge--ai">AI</span>
+              <span class="sample-tag">Sample</span>
+            </div>
+            <h2 class="card__title">Prompt Engineering Workshop</h2>
+            <p class="card__desc">
+              Hands-on session on writing structured prompts and evaluating LLM outputs for student projects.
+            </p>
+            <ul class="card__meta-list">
+              <li><strong>Date:</strong> Tue, Dec 1, 2026</li>
+              <li><strong>Time:</strong> 4:00 PM – 5:30 PM</li>
+              <li><strong>Venue:</strong> Innovation Lab 204</li>
+            </ul>
+            <div class="card__footer">
+              <button type="button" class="bookmark-btn" aria-pressed="false">Save Event</button>
+            </div>
+          </article>
+
+          <!-- Event 2 -->
+          <article class="card">
+            <div class="card__top">
+              <span class="category-badge category-badge--web">Web Development</span>
+              <span class="sample-tag">Sample</span>
+            </div>
+            <h2 class="card__title">CSS Grid &amp; Responsive Layouts Jam</h2>
+            <p class="card__desc">
+              Build fluid mobile-first page layouts from scratch using modern CSS Grid and Flexbox.
+            </p>
+            <ul class="card__meta-list">
+              <li><strong>Date:</strong> Wed, Dec 2, 2026</li>
+              <li><strong>Time:</strong> 5:00 PM – 6:30 PM</li>
+              <li><strong>Venue:</strong> CS Building Room 108</li>
+            </ul>
+            <div class="card__footer">
+              <button type="button" class="bookmark-btn" aria-pressed="false">Save Event</button>
+            </div>
+          </article>
+
+          <!-- Event 3 -->
+          <article class="card">
+            <div class="card__top">
+              <span class="category-badge category-badge--robotics">Robotics</span>
+              <span class="sample-tag">Sample</span>
+            </div>
+            <h2 class="card__title">Autonomous Rover Sensor Lab</h2>
+            <p class="card__desc">
+              Test ultrasonic and LiDAR obstacle-avoidance routines on the club's indoor test track.
+            </p>
+            <ul class="card__meta-list">
+              <li><strong>Date:</strong> Thu, Dec 3, 2026</li>
+              <li><strong>Time:</strong> 3:30 PM – 5:30 PM</li>
+              <li><strong>Venue:</strong> Robotics Makerspace</li>
+            </ul>
+            <div class="card__footer">
+              <button type="button" class="bookmark-btn" aria-pressed="false">Save Event</button>
+            </div>
+          </article>
+
+          <!-- Event 4 -->
+          <article class="card">
+            <div class="card__top">
+              <span class="category-badge category-badge--iot">IoT</span>
+              <span class="sample-tag">Sample</span>
+            </div>
+            <h2 class="card__title">Smart Dorm Weather Station</h2>
+            <p class="card__desc">
+              Wire DHT22 sensors to an ESP32 microcontroller and stream live temperature readings.
+            </p>
+            <ul class="card__meta-list">
+              <li><strong>Date:</strong> Fri, Dec 4, 2026</li>
+              <li><strong>Time:</strong> 2:00 PM – 4:00 PM</li>
+              <li><strong>Venue:</strong> Engineering Annex B12</li>
+            </ul>
+            <div class="card__footer">
+              <button type="button" class="bookmark-btn" aria-pressed="false">Save Event</button>
+            </div>
+          </article>
+
+          <!-- Event 5 -->
+          <article class="card">
+            <div class="card__top">
+              <span class="category-badge category-badge--web">Web Development</span>
+              <span class="sample-tag">Sample</span>
+            </div>
+            <h2 class="card__title">Campus Web Accessibility Clinic</h2>
+            <p class="card__desc">
+              Audit student websites for keyboard navigation, semantic HTML, and color contrast.
+            </p>
+            <ul class="card__meta-list">
+              <li><strong>Date:</strong> Sat, Dec 5, 2026</li>
+              <li><strong>Time:</strong> 11:00 AM – 1:00 PM</li>
+              <li><strong>Venue:</strong> Library Media Studio</li>
+            </ul>
+            <div class="card__footer">
+              <button type="button" class="bookmark-btn" aria-pressed="false">Save Event</button>
+            </div>
+          </article>
+
+          <!-- Event 6 -->
+          <article class="card">
+            <div class="card__top">
+              <span class="category-badge category-badge--ai">AI</span>
+              <span class="sample-tag">Sample</span>
+            </div>
+            <h2 class="card__title">Edge AI on Raspberry Pi</h2>
+            <p class="card__desc">
+              Run lightweight image classification models locally without cloud APIs.
+            </p>
+            <ul class="card__meta-list">
+              <li><strong>Date:</strong> Sun, Dec 6, 2026</li>
+              <li><strong>Time:</strong> 3:00 PM – 5:00 PM</li>
+              <li><strong>Venue:</strong> Makerspace Bay 2</li>
+            </ul>
+            <div class="card__footer">
+              <button type="button" class="bookmark-btn" aria-pressed="false">Save Event</button>
+            </div>
+          </article>
+
+          <!-- Event 7 -->
+          <article class="card">
+            <div class="card__top">
+              <span class="category-badge category-badge--robotics">Robotics</span>
+              <span class="sample-tag">Sample</span>
+            </div>
+            <h2 class="card__title">Line-Follower Bot Time Trials</h2>
+            <p class="card__desc">
+              Friendly open track night to tune PID controllers and race custom line-following bots.
+            </p>
+            <ul class="card__meta-list">
+              <li><strong>Date:</strong> Tue, Dec 8, 2026</li>
+              <li><strong>Time:</strong> 4:30 PM – 6:30 PM</li>
+              <li><strong>Venue:</strong> Student Union Atrium</li>
+            </ul>
+            <div class="card__footer">
+              <button type="button" class="bookmark-btn" aria-pressed="false">Save Event</button>
+            </div>
+          </article>
+
+          <!-- Event 8 -->
+          <article class="card">
+            <div class="card__top">
+              <span class="category-badge category-badge--iot">IoT</span>
+              <span class="sample-tag">Sample</span>
+            </div>
+            <h2 class="card__title">MQTT &amp; Home Automation Basics</h2>
+            <p class="card__desc">
+              Connect smart relays and moisture sensors to a lightweight local MQTT broker.
+            </p>
+            <ul class="card__meta-list">
+              <li><strong>Date:</strong> Wed, Dec 9, 2026</li>
+              <li><strong>Time:</strong> 5:00 PM – 6:30 PM</li>
+              <li><strong>Venue:</strong> Engineering Annex B12</li>
+            </ul>
+            <div class="card__footer">
+              <button type="button" class="bookmark-btn" aria-pressed="false">Save Event</button>
+            </div>
+          </article>
+
+          <!-- Event 9 -->
+          <article class="card">
+            <div class="card__top">
+              <span class="category-badge category-badge--web">Web Development</span>
+              <span class="sample-tag">Sample</span>
+            </div>
+            <h2 class="card__title">REST APIs with Express Intro</h2>
+            <p class="card__desc">
+              Design clean JSON endpoints, validate request bodies, and test routes step by step.
+            </p>
+            <ul class="card__meta-list">
+              <li><strong>Date:</strong> Thu, Dec 10, 2026</li>
+              <li><strong>Time:</strong> 4:00 PM – 6:00 PM</li>
+              <li><strong>Venue:</strong> CS Building Room 108</li>
+            </ul>
+            <div class="card__footer">
+              <button type="button" class="bookmark-btn" aria-pressed="false">Save Event</button>
+            </div>
+          </article>
+
+          <!-- Event 10 -->
+          <article class="card">
+            <div class="card__top">
+              <span class="category-badge category-badge--ai">AI</span>
+              <span class="sample-tag">Sample</span>
+            </div>
+            <h2 class="card__title">Intro to Computer Vision</h2>
+            <p class="card__desc">
+              Learn how object detection pipelines work using open datasets and Python notebooks.
+            </p>
+            <ul class="card__meta-list">
+              <li><strong>Date:</strong> Fri, Dec 11, 2026</li>
+              <li><strong>Time:</strong> 3:00 PM – 4:30 PM</li>
+              <li><strong>Venue:</strong> Innovation Lab 204</li>
+            </ul>
+            <div class="card__footer">
+              <button type="button" class="bookmark-btn" aria-pressed="false">Save Event</button>
+            </div>
+          </article>
+
+          <!-- Event 11 -->
+          <article class="card">
+            <div class="card__top">
+              <span class="category-badge category-badge--iot">IoT</span>
+              <span class="sample-tag">Sample</span>
+            </div>
+            <h2 class="card__title">Soldering &amp; PCB Prototyping 101</h2>
+            <p class="card__desc">
+              Beginner-friendly workshop covering through-hole soldering and multimeter debugging.
+            </p>
+            <ul class="card__meta-list">
+              <li><strong>Date:</strong> Sat, Dec 12, 2026</li>
+              <li><strong>Time:</strong> 1:00 PM – 3:30 PM</li>
+              <li><strong>Venue:</strong> Robotics Makerspace</li>
+            </ul>
+            <div class="card__footer">
+              <button type="button" class="bookmark-btn" aria-pressed="false">Save Event</button>
+            </div>
+          </article>
+
+          <!-- Event 12 -->
+          <article class="card">
+            <div class="card__top">
+              <span class="category-badge category-badge--robotics">Robotics</span>
+              <span class="sample-tag">Sample</span>
+            </div>
+            <h2 class="card__title">Robotic Arm Kinematics Demo</h2>
+            <p class="card__desc">
+              Watch a 6-DOF student-built arm pick and sort blocks using inverse kinematics.
+            </p>
+            <ul class="card__meta-list">
+              <li><strong>Date:</strong> Tue, Dec 15, 2026</li>
+              <li><strong>Time:</strong> 4:00 PM – 5:30 PM</li>
+              <li><strong>Venue:</strong> Mechanical Hall 102</li>
+            </ul>
+            <div class="card__footer">
+              <button type="button" class="bookmark-btn" aria-pressed="false">Save Event</button>
+            </div>
+          </article>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <p class="site-footer__note"><strong>Campus Compass</strong> · Stage 1 (HTML &amp; CSS)</p>
+      <p class="site-footer__note">Sample data only — no real college listings or personal details.</p>
+    </div>
+  </footer>
+</body>
+</html>

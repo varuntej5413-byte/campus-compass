@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Campus Compass — Projects</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <div class="sample-notice" role="region" aria-label="Sample data notice">
+    <div class="container sample-notice__inner">
+      <span class="sample-notice__tag">Sample Data</span>
+      <p class="sample-notice__text">
+        The 4 showcase projects below are labelled Sample, alongside a blank placeholder for your hackathon submission.
+      </p>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a href="index.html" class="brand">
+        <span class="brand__mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="10"></circle>
+            <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon>
+          </svg>
+        </span>
+        <span>Campus Compass</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <ul class="site-nav__list">
+          <li><a href="index.html" class="site-nav__link">Home</a></li>
+          <li><a href="events.html" class="site-nav__link">Events</a></li>
+          <li><a href="saved.html" class="site-nav__link">Saved</a></li>
+          <li><a href="teammates.html" class="site-nav__link">Teammates</a></li>
+          <li><a href="projects.html" class="site-nav__link" aria-current="page">Projects</a></li>
+          <li><a href="index.html#about-section" class="site-nav__link">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="site-main">
+    <div class="container">
+      <section class="page-intro" aria-labelledby="projects-heading">
+        <p class="page-intro__eyebrow">Student Showcase · 5 Project Cards</p>
+        <h1 id="projects-heading" class="page-intro__title">Student Projects</h1>
+        <p class="page-intro__lead">
+          See what students are building across campus, plus a dedicated spot for your Build to Ship Hackathon submission.
+        </p>
+      </section>
+
+      <!-- Separate Featured Placeholder Card for Build to Ship Hackathon Submission -->
+      <section aria-labelledby="featured-hackathon-heading">
+        <div class="section__header">
+          <h2 id="featured-hackathon-heading" class="section__title">Featured Submission Slot</h2>
+        </div>
+
+        <article class="card card--featured-placeholder">
+          <div class="card__top">
+            <span class="placeholder-tag">Build to Ship Hackathon</span>
+            <span class="sample-tag">Placeholder</span>
+          </div>
+          <h3 class="card__title">Your Build to Ship Hackathon Submission</h3>
+          <p class="card__desc">
+            This featured card is a placeholder reserved for your real hackathon project. Share your details whenever you are ready to replace these fields.
+          </p>
+          <ul class="placeholder-slots" aria-label="Placeholder fields awaiting your details">
+            <li><strong>Project Title:</strong> <em>[To be added]</em></li>
+            <li><strong>Category:</strong> <em>[To be added]</em></li>
+            <li><strong>Summary &amp; Tech Stack:</strong> <em>[To be added]</em></li>
+            <li><strong>Demo / Repo Link:</strong> <em>[To be added]</em></li>
+          </ul>
+        </article>
+      </section>
+
+      <!-- 4 Sample Projects (each labelled "Sample") -->
+      <section class="section" aria-labelledby="sample-projects-heading">
+        <div class="section__header">
+          <h2 id="sample-projects-heading" class="section__title">Sample Student Projects</h2>
+        </div>
+
+        <div class="card-grid card-grid--two">
+          <!-- Sample Project 1 -->
+          <article class="card">
+            <div class="card__top">
+              <span class="category-badge category-badge--ai">AI</span>
+              <span class="sample-tag">Sample</span>
+            </div>
+            <h3 class="card__title">StudyMate Flashcard AI</h3>
+            <p class="card__desc">
+              Generates spaced-repetition quiz decks from student lecture outlines so exam review stays focused.
+            </p>
+            <ul class="card__meta-list">
+              <li><strong>Team:</strong> Fictional Sample Team</li>
+              <li><strong>Stack:</strong> Python, Vanilla JS, HTML/CSS</li>
+            </ul>
+          </article>
+
+          <!-- Sample Project 2 -->
+          <article class="card">
+            <div class="card__top">
+              <span class="category-badge category-badge--web">Web Development</span>
+              <span class="sample-tag">Sample</span>
+            </div>
+            <h3 class="card__title">ClubHub Directory</h3>
+            <p class="card__desc">
+              Fast, keyboard-accessible directory of fictional student clubs with meeting times and room locations.
+            </p>
+            <ul class="card__meta-list">
+              <li><strong>Team:</strong> Fictional Sample Team</li>
+              <li><strong>Stack:</strong> HTML, CSS Grid, Node.js</li>
+            </ul>
+          </article>
+
+          <!-- Sample Project 3 -->
+          <article class="card">
+            <div class="card__top">
+              <span class="category-badge category-badge--robotics">Robotics</span>
+              <span class="sample-tag">Sample</span>
+            </div>
+            <h3 class="card__title">Campus Rover Mk-II</h3>
+            <p class="card__desc">
+              Indoor obstacle-avoiding rover built with ultrasonic rangefinders and an open-source chassis.
+            </p>
+            <ul class="card__meta-list">
+              <li><strong>Team:</strong> Fictional Sample Team</li>
+              <li><strong>Stack:</strong> C++, ROS2, 3D-Printed Parts</li>
+            </ul>
+          </article>
+
+          <!-- Sample Project 4 -->
+          <article class="card">
+            <div class="card__top">
+              <span class="category-badge category-badge--iot">IoT</span>
+              <span class="sample-tag">Sample</span>
+            </div>
+            <h3 class="card__title">DormAir Quality Node</h3>
+            <p class="card__desc">
+              Low-power ESP32 air-quality monitor that logs room temperature, humidity, and CO2 trends.
+            </p>
+            <ul class="card__meta-list">
+              <li><strong>Team:</strong> Fictional Sample Team</li>
+              <li><strong>Stack:</strong> ESP32, MQTT, HTML/CSS</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <p class="site-footer__note"><strong>Campus Compass</strong> · Stage 1 (HTML &amp; CSS)</p>
+      <p class="site-footer__note">Sample data only — no real college listings or personal details.</p>
+    </div>
+  </footer>
+</body>
+</html>

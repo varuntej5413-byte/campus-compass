@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Campus Compass — Teammates</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <div class="sample-notice" role="region" aria-label="Sample data notice">
+    <div class="container sample-notice__inner">
+      <span class="sample-notice__tag">Sample Data</span>
+      <p class="sample-notice__text">
+        All 8 student profiles below are completely fictional examples — no real students or contact details.
+      </p>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a href="index.html" class="brand">
+        <span class="brand__mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="10"></circle>
+            <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon>
+          </svg>
+        </span>
+        <span>Campus Compass</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <ul class="site-nav__list">
+          <li><a href="index.html" class="site-nav__link">Home</a></li>
+          <li><a href="events.html" class="site-nav__link">Events</a></li>
+          <li><a href="saved.html" class="site-nav__link">Saved</a></li>
+          <li><a href="teammates.html" class="site-nav__link" aria-current="page">Teammates</a></li>
+          <li><a href="projects.html" class="site-nav__link">Projects</a></li>
+          <li><a href="index.html#about-section" class="site-nav__link">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="site-main">
+    <div class="container">
+      <section class="page-intro" aria-labelledby="teammates-heading">
+        <p class="page-intro__eyebrow">Collaborate · 8 Sample Profiles</p>
+        <h1 id="teammates-heading" class="page-intro__title">Find Teammates</h1>
+        <p class="page-intro__lead">
+          Discover fictional student builders across AI, Web Development, Robotics, and IoT for hackathons and class projects.
+        </p>
+      </section>
+
+      <!-- Interest & Skill Filter Toolbar (UI ready in Stage 1; JS filtering added in Stage 2) -->
+      <section class="toolbar toolbar--split" aria-label="Teammate filters">
+        <div class="toolbar__group">
+          <span class="toolbar__label" id="teammate-interest-label">Filter by interest</span>
+          <div class="filter-pills" role="group" aria-labelledby="teammate-interest-label">
+            <button type="button" class="filter-pill" aria-pressed="true">All</button>
+            <button type="button" class="filter-pill" aria-pressed="false">AI</button>
+            <button type="button" class="filter-pill" aria-pressed="false">Web Development</button>
+            <button type="button" class="filter-pill" aria-pressed="false">Robotics</button>
+            <button type="button" class="filter-pill" aria-pressed="false">IoT</button>
+          </div>
+        </div>
+
+        <div class="toolbar__group">
+          <label for="skill-filter" class="toolbar__label">Filter by skill</label>
+          <input
+            id="skill-filter"
+            type="search"
+            class="toolbar__input"
+            placeholder="e.g. Python, CSS, ESP32, ROS2..."
+          >
+        </div>
+
+        <p class="toolbar__note">
+          Stage 1 preview: live interest + skill filtering will be wired up in Stage 2.
+        </p>
+      </section>
+
+      <!-- 8 Fictional Student Profiles -->
+      <section aria-label="Student profiles">
+        <div class="card-grid">
+          <!-- Profile 1 -->
+          <article class="card">
+            <div class="card__top">
+              <div class="teammate-header">
+                <span class="avatar-initials" aria-hidden="true">AN</span>
+                <div>
+                  <h2 class="card__title">Aarav Nair</h2>
+                  <p class="teammate-role">Junior · Computer Science</p>
+                </div>
+              </div>
+              <span class="sample-tag">Sample</span>
+            </div>
+            <span class="category-badge category-badge--ai">AI</span>
+            <p class="card__desc">
+              Looking for hackathon teammates to build campus study-helper tools with lightweight models.
+            </p>
+            <ul class="skill-list" aria-label="Skills">
+              <li class="skill-tag">Python</li>
+              <li class="skill-tag">PyTorch</li>
+              <li class="skill-tag">Data Viz</li>
+            </ul>
+          </article>
+
+          <!-- Profile 2 -->
+          <article class="card">
+            <div class="card__top">
+              <div class="teammate-header">
+                <span class="avatar-initials" aria-hidden="true">ML</span>
+                <div>
+                  <h2 class="card__title">Maya Lin</h2>
+                  <p class="teammate-role">Sophomore · Interactive Media</p>
+                </div>
+              </div>
+              <span class="sample-tag">Sample</span>
+            </div>
+            <span class="category-badge category-badge--web">Web Development</span>
+            <p class="card__desc">
+              Seeking a backend partner to launch an accessible directory for student clubs.
+            </p>
+            <ul class="skill-list" aria-label="Skills">
+              <li class="skill-tag">HTML/CSS</li>
+              <li class="skill-tag">JavaScript</li>
+              <li class="skill-tag">UI Design</li>
+            </ul>
+          </article>
+
+          <!-- Profile 3 -->
+          <article class="card">
+            <div class="card__top">
+              <div class="teammate-header">
+                <span class="avatar-initials" aria-hidden="true">DM</span>
+                <div>
+                  <h2 class="card__title">Diego Morales</h2>
+                  <p class="teammate-role">Senior · Mechanical Eng.</p>
+                </div>
+              </div>
+              <span class="sample-tag">Sample</span>
+            </div>
+            <span class="category-badge category-badge--robotics">Robotics</span>
+            <p class="card__desc">
+              Building an indoor test rover and looking for navigation and vision teammates.
+            </p>
+            <ul class="skill-list" aria-label="Skills">
+              <li class="skill-tag">CAD</li>
+              <li class="skill-tag">ROS2</li>
+              <li class="skill-tag">C++</li>
+            </ul>
+          </article>
+
+          <!-- Profile 4 -->
+          <article class="card">
+            <div class="card__top">
+              <div class="teammate-header">
+                <span class="avatar-initials" aria-hidden="true">PK</span>
+                <div>
+                  <h2 class="card__title">Priya Kulkarni</h2>
+                  <p class="teammate-role">Junior · Electrical Eng.</p>
+                </div>
+              </div>
+              <span class="sample-tag">Sample</span>
+            </div>
+            <span class="category-badge category-badge--iot">IoT</span>
+            <p class="card__desc">
+              Need a web developer to help visualize live soil-moisture data from greenhouse sensors.
+            </p>
+            <ul class="skill-list" aria-label="Skills">
+              <li class="skill-tag">ESP32</li>
+              <li class="skill-tag">MQTT</li>
+              <li class="skill-tag">Soldering</li>
+            </ul>
+          </article>
+
+          <!-- Profile 5 -->
+          <article class="card">
+            <div class="card__top">
+              <div class="teammate-header">
+                <span class="avatar-initials" aria-hidden="true">JB</span>
+                <div>
+                  <h2 class="card__title">Jordan Brooks</h2>
+                  <p class="teammate-role">Sophomore · Software Eng.</p>
+                </div>
+              </div>
+              <span class="sample-tag">Sample</span>
+            </div>
+            <span class="category-badge category-badge--web">Web Development</span>
+            <p class="card__desc">
+              Happy to build Express APIs and MongoDB schemas for weekend student hackathon teams.
+            </p>
+            <ul class="skill-list" aria-label="Skills">
+              <li class="skill-tag">Node.js</li>
+              <li class="skill-tag">Express</li>
+              <li class="skill-tag">MongoDB</li>
+            </ul>
+          </article>
+
+          <!-- Profile 6 -->
+          <article class="card">
+            <div class="card__top">
+              <div class="teammate-header">
+                <span class="avatar-initials" aria-hidden="true">HS</span>
+                <div>
+                  <h2 class="card__title">Hana Sato</h2>
+                  <p class="teammate-role">Senior · Data Science</p>
+                </div>
+              </div>
+              <span class="sample-tag">Sample</span>
+            </div>
+            <span class="category-badge category-badge--ai">AI</span>
+            <p class="card__desc">
+              Interested in teaming up with hardware builders who want onboard object detection.
+            </p>
+            <ul class="skill-list" aria-label="Skills">
+              <li class="skill-tag">Computer Vision</li>
+              <li class="skill-tag">Python</li>
+              <li class="skill-tag">FastAPI</li>
+            </ul>
+          </article>
+
+          <!-- Profile 7 -->
+          <article class="card">
+            <div class="card__top">
+              <div class="teammate-header">
+                <span class="avatar-initials" aria-hidden="true">TH</span>
+                <div>
+                  <h2 class="card__title">Tariq Hassan</h2>
+                  <p class="teammate-role">Junior · Mechatronics</p>
+                </div>
+              </div>
+              <span class="sample-tag">Sample</span>
+            </div>
+            <span class="category-badge category-badge--robotics">Robotics</span>
+            <p class="card__desc">
+              Designing a compact maze-solving robot; open to joining a multidisciplinary team.
+            </p>
+            <ul class="skill-list" aria-label="Skills">
+              <li class="skill-tag">Arduino</li>
+              <li class="skill-tag">PID Control</li>
+              <li class="skill-tag">3D Printing</li>
+            </ul>
+          </article>
+
+          <!-- Profile 8 -->
+          <article class="card">
+            <div class="card__top">
+              <div class="teammate-header">
+                <span class="avatar-initials" aria-hidden="true">EN</span>
+                <div>
+                  <h2 class="card__title">Elena Novak</h2>
+                  <p class="teammate-role">Sophomore · Computer Eng.</p>
+                </div>
+              </div>
+              <span class="sample-tag">Sample</span>
+            </div>
+            <span class="category-badge category-badge--iot">IoT</span>
+            <p class="card__desc">
+              Prototyping a low-cost campus bike-rack occupancy sensor; looking for web or AI peers.
+            </p>
+            <ul class="skill-list" aria-label="Skills">
+              <li class="skill-tag">Raspberry Pi</li>
+              <li class="skill-tag">Sensors</li>
+              <li class="skill-tag">JavaScript</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <p class="site-footer__note"><strong>Campus Compass</strong> · Stage 1 (HTML &amp; CSS)</p>
+      <p class="site-footer__note">Sample data only — no real college listings or personal details.</p>
+    </div>
+  </footer>
+</body>
+</html>

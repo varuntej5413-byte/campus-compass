@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Campus Compass — Saved Events</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <div class="sample-notice" role="region" aria-label="Sample data notice">
+    <div class="container sample-notice__inner">
+      <span class="sample-notice__tag">Sample Data</span>
+      <p class="sample-notice__text">
+        Saved events use sample data and will persist in your browser starting in Stage 2.
+      </p>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a href="index.html" class="brand">
+        <span class="brand__mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="10"></circle>
+            <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon>
+          </svg>
+        </span>
+        <span>Campus Compass</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <ul class="site-nav__list">
+          <li><a href="index.html" class="site-nav__link">Home</a></li>
+          <li><a href="events.html" class="site-nav__link">Events</a></li>
+          <li><a href="saved.html" class="site-nav__link" aria-current="page">Saved</a></li>
+          <li><a href="teammates.html" class="site-nav__link">Teammates</a></li>
+          <li><a href="projects.html" class="site-nav__link">Projects</a></li>
+          <li><a href="index.html#about-section" class="site-nav__link">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="site-main">
+    <div class="container">
+      <section class="page-intro" aria-labelledby="saved-heading">
+        <p class="page-intro__eyebrow">Personal Shortlist</p>
+        <h1 id="saved-heading" class="page-intro__title">Saved Events</h1>
+        <p class="page-intro__lead">
+          Keep track of the campus workshops and meetups you plan to attend.
+        </p>
+      </section>
+
+      <!-- Helpful Empty State -->
+      <section class="empty-state" aria-labelledby="empty-saved-heading">
+        <div class="empty-state__icon" aria-hidden="true">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path>
+          </svg>
+        </div>
+        <h2 id="empty-saved-heading" class="empty-state__title">No saved events yet</h2>
+        <p class="empty-state__desc">
+          Browse the Events page and click <strong>Save Event</strong> on anything that catches your eye. Bookmark persistence with <code>localStorage</code> arrives in Stage 2.
+        </p>
+        <a href="events.html" class="btn btn--primary">Browse Upcoming Events</a>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <p class="site-footer__note"><strong>Campus Compass</strong> · Stage 1 (HTML &amp; CSS)</p>
+      <p class="site-footer__note">Sample data only — no real college listings or personal details.</p>
+    </div>
+  </footer>
+</body>
+</html>
